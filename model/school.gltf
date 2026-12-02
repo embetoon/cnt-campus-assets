@@ -1,0 +1,914 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.0",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 123180
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 65921,
+      "max": [
+        21.062686920166016,
+        14.429977416992188,
+        35.781829833984375
+      ],
+      "min": [
+        -21.062686920166016,
+        -0.00002052506897598505,
+        -35.78182601928711
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 65921
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 65921
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 42879
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 25302,
+      "max": [
+        20.024253845214844,
+        14.4209623336792,
+        35.213356018066406
+      ],
+      "min": [
+        -19.97573471069336,
+        -0.06812135130167007,
+        -34.78662872314453
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 25302
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 25302
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 539307
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 539307,
+      "max": [
+        11.739529609680176,
+        10.211899757385254,
+        38.7630500793457
+      ],
+      "min": [
+        -8.511445999145508,
+        2.694824457168579,
+        -28.93084144592285
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 539307
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 539307
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 64737
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62031,
+      "max": [
+        11.460296630859375,
+        10.022042274475098,
+        39.033714294433594
+      ],
+      "min": [
+        -8.081496238708496,
+        0.05919478088617325,
+        -28.67859649658203
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 62031
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 62031
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 240372
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 123828,
+      "max": [
+        -8.209748268127441,
+        8.03123950958252,
+        -1.5782064199447632
+      ],
+      "min": [
+        -14.322219848632812,
+        3.5229663848876953,
+        -22.0024356842041
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 123828
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 123828
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 109380
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 60720,
+      "max": [
+        -8.53061294555664,
+        7.724686622619629,
+        -2.045030355453491
+      ],
+      "min": [
+        -14.0564603805542,
+        3.9697530269622803,
+        -21.511354446411133
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 60720
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 60720
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 467820
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 331653,
+      "max": [
+        -8.239859580993652,
+        7.543000221252441,
+        -1.7094658613204956
+      ],
+      "min": [
+        -14.635059356689453,
+        0.10711413621902466,
+        -22.931743621826172
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 331653
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 331653
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 708
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 490,
+      "max": [
+        20.050283432006836,
+        2.01190447807312,
+        34.68623352050781
+      ],
+      "min": [
+        -19.99185562133789,
+        0.0046051060780882835,
+        -34.687686920166016
+      ]
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 490
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 490
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 309903
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 309903,
+      "byteLength": 127461
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 437364,
+      "byteLength": 4238905
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4676269,
+      "byteLength": 472787
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5149056,
+      "byteLength": 1097002
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6246058,
+      "byteLength": 409768
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6655826,
+      "byteLength": 1920196
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8576022,
+      "byteLength": 2903
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 4
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 3
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 5
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 6
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 7
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 8
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "texture_normal_4",
+      "mimeType": "image/webp",
+      "uri": "texture_normal_4.webp"
+    },
+    {
+      "name": "texture_diff.png",
+      "mimeType": "image/webp",
+      "uri": "texture_diff.png.webp"
+    },
+    {
+      "name": "texture_metal_3-texture_rough_1",
+      "mimeType": "image/webp",
+      "uri": "texture_metal_3-texture_rough_1.webp"
+    },
+    {
+      "name": "texture_normal2",
+      "mimeType": "image/webp",
+      "uri": "texture_normal2.webp"
+    },
+    {
+      "name": "texture_diff2.png",
+      "mimeType": "image/webp",
+      "uri": "texture_diff2.png.webp"
+    },
+    {
+      "name": "texture_metal2-texture_rough2",
+      "mimeType": "image/webp",
+      "uri": "texture_metal2-texture_rough2.webp"
+    },
+    {
+      "name": "64_Vegetation_Bark_Ponderosa",
+      "mimeType": "image/webp",
+      "uri": "64_Vegetation_Bark_Ponderosa.webp"
+    },
+    {
+      "name": "56_15141849-Plumeria-leaf-isolated-on-white-background-Stock-Photo",
+      "mimeType": "image/webp",
+      "uri": "56_15141849-Plumeria-leaf-isolated-on-white-background-Stock-Photo.webp"
+    },
+    {
+      "name": "texture_diff.png",
+      "mimeType": "image/webp",
+      "uri": "texture_diff.png-1.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "school.bin",
+      "byteLength": 8578925
+    }
+  ],
+  "materials": [
+    {
+      "name": "24 - Default",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "23 - Default",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 5
+        }
+      },
+      "normalTexture": {
+        "index": 4
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ketapangleaves1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.05094553157687187,
+          0.1605130136013031,
+          0.010860694572329521,
+          1
+        ],
+        "metallicFactor": 0
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "Vegetation_Bark_Ponderosa.003",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 6,
+          "extensions": {
+            "KHR_texture_transform": {
+              "offset": [
+                0,
+                0.5
+              ],
+              "scale": [
+                0.5,
+                0.5
+              ]
+            }
+          }
+        }
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "15141849-Plumeria-leaf-isolated-on-white-background-Stock-Photo.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 7
+        }
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "Color_F17.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.239215686917305,
+          0.4000000059604645,
+          0.0784313753247261,
+          1
+        ],
+        "metallicFactor": 0
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "Vegetation_Bark_Ponderosa.002",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 6
+        }
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "22 - Default",
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 8
+        }
+      },
+      "extensions": {
+        "KHR_materials_anisotropy": {
+          "anisotropyRotation": 1.5707963267948966
+        },
+        "KHR_materials_clearcoat": {
+          "clearcoatFactor": 0,
+          "clearcoatRoughnessFactor": 0
+        },
+        "KHR_materials_ior": {
+          "ior": 1.5199999809265137
+        },
+        "KHR_materials_specular": {
+          "specularColorFactor": [
+            2,
+            2,
+            2
+          ]
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Mesh.005",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 0,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 4,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 1,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mesh.009",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 8,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 2,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        },
+        {
+          "attributes": {
+            "POSITION": 13,
+            "NORMAL": 14,
+            "TEXCOORD_0": 15
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 12,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 3,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        },
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 16,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 4,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        },
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 20,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 5,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        },
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 24,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 6,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mesh.017",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 29,
+            "NORMAL": 30,
+            "TEXCOORD_0": 31
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 28,
+          "extensions": {
+            "KHR_draco_mesh_compression": {
+              "bufferView": 7,
+              "attributes": {
+                "POSITION": 0,
+                "NORMAL": 1,
+                "TEXCOORD_0": 2
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Base1",
+      "mesh": 0
+    },
+    {
+      "name": "base2",
+      "mesh": 1
+    },
+    {
+      "name": "Tree",
+      "mesh": 2
+    },
+    {
+      "name": "WALL",
+      "mesh": 3
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_draco_mesh_compression",
+    "KHR_materials_anisotropy",
+    "KHR_materials_clearcoat",
+    "KHR_materials_ior",
+    "KHR_materials_specular",
+    "KHR_texture_transform"
+  ],
+  "extensionsRequired": [
+    "KHR_draco_mesh_compression",
+    "KHR_texture_transform"
+  ]
+}
